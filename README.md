@@ -9,14 +9,14 @@ Every project, with screenshots and what I built, is on **[gabcat.dev/work](http
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://gabcat.dev/work/stormwatch"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="assets/planet-stormwatch-dark-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/planet-stormwatch-light-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/planet-stormwatch-dark.webp"><img alt="Stormwatch, drawn as a ringed planet" src="assets/planet-stormwatch-light.webp" width="100%"></picture></a>
+<a href="https://gabcat.dev/work/stormwatch"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="assets/figure-stormwatch-dark-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/figure-stormwatch-light-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/figure-stormwatch-dark.webp"><img alt="Rain falling from a storm cloud onto a rising river, drawn in particles" src="assets/figure-stormwatch-light.webp" width="100%"></picture></a>
 
 **Stormwatch**<br>
 Flood warnings for Naga City, before the water rises. It won AI.DEAS for Impact 2025 and a ₱100,000 seed grant.<br>
 [stormwatch.app](https://stormwatch.app), [code](https://github.com/gab-cat/stormwatch-dashboard)
 </td>
 <td width="50%" valign="top">
-<a href="https://gabcat.dev/work/games-of-the-generals"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="assets/planet-games-of-the-generals-dark-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/planet-games-of-the-generals-light-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/planet-games-of-the-generals-dark.webp"><img alt="Games of the Generals, drawn as a ringed planet" src="assets/planet-games-of-the-generals-light.webp" width="100%"></picture></a>
+<a href="https://gabcat.dev/work/games-of-the-generals"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="assets/figure-games-of-the-generals-dark-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/figure-games-of-the-generals-light-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/figure-games-of-the-generals-dark.webp"><img alt="A Games of the Generals board where one piece challenges another, drawn in particles" src="assets/figure-games-of-the-generals-light.webp" width="100%"></picture></a>
 
 **Games of the Generals**<br>
 The classic Filipino strategy game, now online. Top 6 in the DOST Esports Game Dev Challenge 2.0.<br>
@@ -28,14 +28,14 @@ The classic Filipino strategy game, now online. Top 6 in the DOST Esports Game D
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://gabcat.dev/work/project-bedrock"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="assets/planet-project-bedrock-dark-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/planet-project-bedrock-light-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/planet-project-bedrock-dark.webp"><img alt="Project Bedrock, drawn as a ringed planet" src="assets/planet-project-bedrock-light.webp" width="100%"></picture></a>
+<a href="https://gabcat.dev/work/project-bedrock"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="assets/figure-project-bedrock-dark-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/figure-project-bedrock-light-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/figure-project-bedrock-dark.webp"><img alt="A LiDAR scan sweeping across hills, drawn in particles" src="assets/figure-project-bedrock-light.webp" width="100%"></picture></a>
 
 **Project Bedrock**<br>
 Property due diligence for Naga City in 30 seconds: flood, quake and landslide risk from LiDAR and PHIVOLCS data.<br>
 [Live site](https://project-bedrock-wheat.vercel.app), [details](https://gabcat.dev/work/project-bedrock)
 </td>
 <td width="50%" valign="top">
-<a href="https://gabcat.dev/work/merchtrack"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="assets/planet-merchtrack-dark-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/planet-merchtrack-light-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/planet-merchtrack-dark.webp"><img alt="MerchTrack, drawn as a ringed planet" src="assets/planet-merchtrack-light.webp" width="100%"></picture></a>
+<a href="https://gabcat.dev/work/merchtrack"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="assets/figure-merchtrack-dark-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/figure-merchtrack-light-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/figure-merchtrack-dark.webp"><img alt="A shirt with a university seal on the chest, drawn in particles" src="assets/figure-merchtrack-light.webp" width="100%"></picture></a>
 
 **MerchTrack**<br>
 University merch, minus the chaos. About 2,750 people used it in its first week.<br>
@@ -47,13 +47,13 @@ University merch, minus the chaos. About 2,750 people used it in its first week.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://gabcat.dev/work/project-relay"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="assets/planet-project-relay-dark-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/planet-project-relay-light-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/planet-project-relay-dark.webp"><img alt="Project Relay, drawn as a ringed planet" src="assets/planet-project-relay-light.webp" width="100%"></picture></a>
+<a href="https://gabcat.dev/work/project-relay"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="assets/figure-project-relay-dark-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/figure-project-relay-light-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/figure-project-relay-dark.webp"><img alt="Applicants streaming through four screening rings, drawn in particles" src="assets/figure-project-relay-light.webp" width="100%"></picture></a>
 
 **Project Relay**<br>
 An applicant tracking system that screens every applicant. Client work under a codename: sole engineer, 1,201 commits, about 280,000 applications.
 </td>
 <td width="50%" valign="top">
-<a href="https://gabcat.dev/work/project-pulse"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="assets/planet-project-pulse-dark-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/planet-project-pulse-light-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/planet-project-pulse-dark.webp"><img alt="Project Pulse, drawn as a ringed planet" src="assets/planet-project-pulse-light.webp" width="100%"></picture></a>
+<a href="https://gabcat.dev/work/project-pulse"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme:dark)" srcset="assets/figure-project-pulse-dark-still.webp"><source media="(prefers-reduced-motion: reduce)" srcset="assets/figure-project-pulse-light-still.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/figure-project-pulse-dark.webp"><img alt="Teammates sending pulses across a shared plane at different times, drawn in particles" src="assets/figure-project-pulse-light.webp" width="100%"></picture></a>
 
 **Project Pulse**<br>
 Async standups in thirty seconds. Client work under a codename: I led product, with Stripe billing, WorkOS sign-in and Cloudflare Workers.
@@ -64,7 +64,7 @@ Async standups in thirty seconds. Client work under a codename: I led product, w
 <details>
 <summary>More projects</summary>
 
-- **gabcat.dev**: my portfolio, one WebGL2 particle field that re-forms for every chapter. The figures on this page are recorded from it. [Live site](https://gabcat.dev), [code](https://github.com/gab-cat/gab-portfolio-v2)
+- **gabcat.dev**: my portfolio, one WebGL2 particle field that re-forms for every chapter. The black hole at the top is recorded from it, and the project figures are drawn in the same particles. [Live site](https://gabcat.dev), [code](https://github.com/gab-cat/gab-portfolio-v2)
 - **Voice Notes**: WhatsApp voice notes, read instead of played. A macOS window that transcribes each note within two seconds of downloading it. [Site](https://gab-cat.github.io/voice-notes/), [code](https://github.com/gab-cat/voice-notes)
 - **Focus Timer**: a macOS app that keeps your Mac awake during focused work. [Site](https://gab-cat.github.io/focus-timer/), [code](https://github.com/gab-cat/focus-timer)
 - **FrontierAnalytics**: climate risk and property data for the Philippines. [Live site](https://frontieranalytics.dev)
